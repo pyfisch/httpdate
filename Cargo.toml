@@ -1,6 +1,6 @@
 [package]
 name = "httpdate"
-version = "1.0.3"
+version = "1.0.4"
 authors = ["Pyfisch <pyfisch@posteo.org>"]
 license = "MIT OR Apache-2.0"
 description = "HTTP date parsing and formatting"
